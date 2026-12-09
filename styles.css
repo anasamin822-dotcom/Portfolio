@@ -301,7 +301,7 @@ button { font-family: inherit; cursor: pointer; }
 @keyframes marquee { to { transform: translateX(-50%); } }
 
 /* ============ CONTINUE WATCHING ============ */
-.cw-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: clamp(16px, 2.5vw, 28px); max-width: 1360px; }
+.cw-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(14px, 2vw, 24px); max-width: 1360px; }
 .cw-card {
   background: var(--card); border: 1px solid var(--card-line); border-radius: 18px; overflow: hidden;
   backdrop-filter: blur(10px); transition: transform .5s var(--ease), box-shadow .5s;
